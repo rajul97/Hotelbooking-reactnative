@@ -1,6 +1,6 @@
 # Hotel Booking App (React Native front end)
 
-**The complete user-facing front end of a hotel booking app: onboarding, sign-up with OTP, destination search, room details, trips and profile, with bottom-tab navigation.**
+The complete user-facing front end of a hotel booking app: onboarding, sign-up with OTP, destination search, room details, trips and profile, with bottom-tab navigation.
 
 ![React Native](https://img.shields.io/badge/React_Native-0.73-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Navigation](https://img.shields.io/badge/React_Navigation-6-6B52AE?style=flat-square)
@@ -63,4 +63,4 @@ Hotelbooking-reactnative/
 
 ---
 
-**[Rajul Gupta](https://github.com/rajul97)** · React Native developer, 2024
+[Rajul Gupta](https://github.com/rajul97) · React Native developer, 2024
